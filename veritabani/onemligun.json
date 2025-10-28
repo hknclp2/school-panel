@@ -1,0 +1,249 @@
+{
+  "önemli_günler_ve_haftalar": [
+    {
+      "ad": "Yeni Yıl",
+      "tarih": "2025-01-01",
+      "hafta": "yılın ilk günü"
+    },
+    {
+      "ad": "Grip Aşısı Farkındalık Haftası",
+      "tarih": "2025-01-08",
+      "hafta": "Ocak ayının 2. haftası"
+    },
+    {
+      "ad": "Verem Eğitim ve Farkındalık Haftası",
+      "tarih": "2025-01-12",
+      "hafta": "Ocak ayının 2. haftası"
+    },
+    {
+      "ad": "Çalışan Gazeteciler Günü",
+      "tarih": "2025-01-10",
+      "hafta": "yılın 2. haftası"
+    },
+    {
+      "ad": "Lösemili Çocuklar Haftası",
+      "tarih": "2025-02-12",
+      "hafta": "Şubat ayının 2. haftası"
+    },
+    {
+      "ad": "Dünya Sigarayı Bırakma Günü",
+      "tarih": "2025-02-09",
+      "hafta": "Şubat ayının 2. haftası"
+    },
+    {
+      "ad": "Deprem Haftası",
+      "tarih": "2025-03-01",
+      "hafta": "Mart ayının ilk haftası"
+    },
+    {
+      "ad": "Yeşilay Haftası",
+      "tarih": "2025-03-01",
+      "hafta": "Mart ayının ilk haftası"
+    },
+    {
+      "ad": "Girişimcilik Haftası",
+      "tarih": "2025-03-03",
+      "hafta": "Mart ayının 1. haftası"
+    },
+    {
+      "ad": "İstiklal Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü",
+      "tarih": "2025-03-12",
+      "hafta": "yılın 11. haftası"
+    },
+    {
+      "ad": "Tüketiciyi Koruma Haftası",
+      "tarih": "2025-03-15",
+      "hafta": "yılın 11. haftası"
+    },
+    {
+      "ad": "Şehitler Günü",
+      "tarih": "2025-03-18",
+      "hafta": "yılın 12. haftası"
+    },
+    {
+      "ad": "Çanakkale Zaferi",
+      "tarih": "2025-03-18",
+      "hafta": "yılın 12. haftası"
+    },
+    {
+      "ad": "Orman Haftası",
+      "tarih": "2025-03-21",
+      "hafta": "yılın 12. haftası"
+    },
+    {
+      "ad": "Dünya Su Günü",
+      "tarih": "2025-03-22",
+      "hafta": "yılın 12. haftası"
+    },
+    {
+      "ad": "Kütüphaneler Haftası",
+      "tarih": "2025-03-24",
+      "hafta": "yılın 13. haftası"
+    },
+    {
+      "ad": "Dünya Tiyatrolar Günü",
+      "tarih": "2025-03-27",
+      "hafta": "yılın 13. haftası"
+    },
+    {
+      "ad": "Avukatlar Günü",
+      "tarih": "2025-04-05",
+      "hafta": "yılın 14. haftası"
+    },
+    {
+      "ad": "Sağlık Haftası",
+      "tarih": "2025-04-07",
+      "hafta": "yılın 15. haftası"
+    },
+    {
+      "ad": "Polis Teşkilatı'nın Kuruluş Yıldönümü",
+      "tarih": "2025-04-10",
+      "hafta": "yılın 15. haftası"
+    },
+    {
+      "ad": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı",
+      "tarih": "2025-04-23",
+      "hafta": "yılın 17. haftası"
+    },
+    {
+      "ad": "Turizm Haftası",
+      "tarih": "2025-04-15",
+      "hafta": "yılın 16. haftası"
+    },
+    {
+      "ad": "Anneler Günü",
+      "tarih": "2025-05-11",
+      "hafta": "Mayıs ayının 2. Pazar günü"
+    },
+    {
+      "ad": "İş Sağlığı ve Güvenliği Haftası",
+      "tarih": "2025-05-04",
+      "hafta": "Mayıs ayının 1. haftası"
+    },
+    {
+      "ad": "1 Mayıs Emek ve Dayanışma Günü",
+      "tarih": "2025-05-01",
+      "hafta": "yılın 18. haftası"
+    },
+    {
+      "ad": "Engelliler Haftası",
+      "tarih": "2025-05-10",
+      "hafta": "Mayıs ayının 2. haftası"
+    },
+    {
+      "ad": "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+      "tarih": "2025-05-19",
+      "hafta": "yılın 21. haftası"
+    },
+    {
+      "ad": "Müzeler Haftası",
+      "tarih": "2025-05-18",
+      "hafta": "Mayıs ayının 3. haftası"
+    },
+    {
+      "ad": "Hava Şehitlerini Anma Günü",
+      "tarih": "2025-05-26",
+      "hafta": "yılın 22. haftası"
+    },
+    {
+      "ad": "Çevre Koruma ve Kontrol Haftası",
+      "tarih": "2025-06-05",
+      "hafta": "Haziran ayının ilk haftası"
+    },
+    {
+      "ad": "Babalar Günü",
+      "tarih": "2025-06-15",
+      "hafta": "Haziran ayının 3. Pazar günü"
+    },
+    {
+      "ad": "Gazeteciler Günü",
+      "tarih": "2025-06-16",
+      "hafta": "yılın 25. haftası"
+    },
+    {
+      "ad": "Şeker Bayramı (Ramazan Bayramı)",
+      "tarih": "2025-06-29",
+      "hafta": "yılın 27. haftası"
+    },
+    {
+      "ad": "Kurban Bayramı",
+      "tarih": "2025-07-06",
+      "hafta": "yılın 28. haftası"
+    },
+    {
+      "ad": "Demokrasi ve Milli Birlik Günü",
+      "tarih": "2025-07-15",
+      "hafta": "yılın 29. haftası"
+    },
+    {
+      "ad": "Zafer Bayramı",
+      "tarih": "2025-08-30",
+      "hafta": "yılın 35. haftası"
+    },
+    {
+      "ad": "Dünya Barış Günü",
+      "tarih": "2025-09-01",
+      "hafta": "yılın 36. haftası"
+    },
+    {
+      "ad": "Gaziler Günü",
+      "tarih": "2025-09-19",
+      "hafta": "yılın 38. haftası"
+    },
+    {
+      "ad": "Deneme günü",
+      "tarih": "2025-09-21",
+      "hafta": "yılın 38. haftası"
+    },
+    {
+      "ad": "29 Ekim Cumhuriyet Bayramı",
+      "tarih": "2025-10-29",
+      "hafta": "yılın 44. haftası"
+    },
+    {
+      "ad": "Kızılay Haftası",
+      "tarih": "2025-10-29",
+      "hafta": "Ekim ayının son haftası"
+    },
+    {
+      "ad": "Organ Bağışı Haftası",
+      "tarih": "2025-11-03",
+      "hafta": "Kasım ayının ilk haftası"
+    },
+    {
+      "ad": "Lösemili Çocuklar Haftası",
+      "tarih": "2025-11-02",
+      "hafta": "Kasım ayının ilk haftası"
+    },
+    {
+      "ad": "Atatürk Haftası",
+      "tarih": "2025-11-10",
+      "hafta": "yılın 46. haftası"
+    },
+    {
+      "ad": "Öğretmenler Günü",
+      "tarih": "2025-11-24",
+      "hafta": "yılın 48. haftası"
+    },
+    {
+      "ad": "Ağız ve Diş Sağlığı Haftası",
+      "tarih": "2025-11-22",
+      "hafta": "Kasım ayının 4. haftası"
+    },
+    {
+      "ad": "Dünya Engelliler Günü",
+      "tarih": "2025-12-03",
+      "hafta": "yılın 49. haftası"
+    },
+    {
+      "ad": "İnsan Hakları Haftası",
+      "tarih": "2025-12-10",
+      "hafta": "yılın 50. haftası"
+    },
+    {
+      "ad": "Tutum, Yatırım ve Türk Malları Haftası (Yerli Malı Haftası)",
+      "tarih": "2025-12-12",
+      "hafta": "Aralık ayının 2. haftası"
+    }
+  ]
+}

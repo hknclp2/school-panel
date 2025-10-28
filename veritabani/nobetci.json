@@ -1,0 +1,18 @@
+[
+  {
+    "tarih": "2025-09-20",
+    "nobetler": [
+      {"yer": "Bahçe", "ogretmen": "X"},
+      {"yer": "Giriş", "ogretmen": "Y"},
+      {"yer": "Birinci Kat", "ogretmen": "Z"}
+    ]
+  },
+  {
+    "tarih": "2025-09-21",
+    "nobetler": [
+      {"yer": "Bahçe", "ogretmen": "X"},
+      {"yer": "Giriş", "ogretmen": "Y"},
+      {"yer": "Birinci Kat", "ogretmen": "Z"}
+    ]
+  }
+]
